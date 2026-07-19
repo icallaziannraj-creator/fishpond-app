@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fishpond Monitoring System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<header>
+
+<h1><i class="fa-solid fa-fish"></i> Fishpond Monitor</h1>
+
+<div class="status">
+
+<span class="dot"></span>
+
+<span id="wifiStatus">ONLINE</span>
+
+</div>
+
+</header>
+
+<div class="clock">
+
+<h2 id="time">00:00:00</h2>
+
+<p id="date">Loading...</p>
+
+</div>
+
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-temperature-three-quarters icon red"></i>
+
+<h3>Temperature</h3>
+
+<h1 id="temp">27.6°C</h1>
+
+<p>Normal</p>
+
+</div>
+
+
+
+<div class="card">
+
+<i class="fa-solid fa-flask icon green"></i>
+
+<h3>pH Level</h3>
+
+<h1 id="ph">7.21</h1>
+
+<p>Healthy</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-water icon cyan"></i>
+
+<h3>Turbidity</h3>
+
+<h1 id="turbidity">8.35 NTU</h1>
+
+<p>Clear</p>
+
+</div>
+
+
+
+
+</div>
+
+
+<section class="feeding">
+
+<h2>Automatic Feeding</h2>
+
+<div class="feed-info">
+
+<div>
+
+<h3>Next Feeding</h3>
+
+<h1 id="nextFeed">2:00 PM</h1>
+
+</div>
+
+<button id="feedBtn">
+
+<i class="fa-solid fa-fish"></i>
+
+Feed Now
+
+</button>
+
+</div>
+
+</section>
+
+
+<section class="pump">
+
+<h2>Water Pump</h2>
+
+<div class="pump-box">
+
+<p>Status:</p>
+
+<h1 id="pumpStatus">OFF</h1>
+
+<label class="switch">
+
+<input type="checkbox" id="pumpSwitch">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+</section>
+
+
+<section class="quality">
+
+<h2>Water Quality</h2>
+
+<div class="progress">
+
+<div class="progress-bar" id="qualityBar"></div>
+
+</div>
+
+<h1 id="qualityText">92%</h1>
+
+</section>
+
+
+<section class="history">
+
+<h2>Live Sensor Data</h2>
+
+<canvas id="chart"></canvas>
+
+</section>
+
+
+<section class="notifications">
+
+<h2>Notifications</h2>
+
+<ul id="notificationList">
+
+<li>✅ System Started</li>
+
+<li>✅ Water Quality Normal</li>
+
+<li>⚠ Next Feeding at 2:00 PM</li>
+
+</ul>
+
+</section>
+
+
+<nav>
+
+<button class="nav-btn active">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</button>
+
+<button class="nav-btn">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Reports
+
+</button>
+
+<button class="nav-btn">
+
+<i class="fa-solid fa-gear"></i>
+
+Settings
+
+</button>
+
+</nav>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script type="module" src="firebase.js"></script>
+<script src="script.js"></script>
+
+
+</body>
+</html>
